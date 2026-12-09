@@ -4,11 +4,12 @@ Cette intégration lit vos pompes à chaleur **Weheat** (Blackbird, Sparrow,
 Flint) par l'API officielle de Weheat, **en lecture seule** : rien n'est
 jamais commandé.
 
-> Connecteur non officiel, **sans lien avec Weheat**. **Jamais testé avec un
+> **Jamais testé avec un
 > vrai compte** ni une vraie pompe à chaleur pour l'instant : il suit la
 > bibliothèque officielle du fabricant (`weheat`, MIT) et l'intégration Weheat
 > de Home Assistant. Vos retours sont les bienvenus sur le forum Gladys.
-> Weheat, Blackbird, Sparrow et Flint sont des marques de leur propriétaire.
+>
+> Weheat et son logo, ainsi que Blackbird, Sparrow et Flint, sont des marques de We Heat. Cette intégration est non officielle, sans lien avec We Heat ni approuvée par We Heat.
 
 ## Ce que vous obtenez
 

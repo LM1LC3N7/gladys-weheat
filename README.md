@@ -4,7 +4,9 @@
 **Weheat** heat pumps (Blackbird, Sparrow, Flint), through the official Weheat
 third-party API, read only: state, water, outside, room and hot water tank
 temperatures, COP, electrical and heat output power, energy totals and water
-flow. **Never tested with a real account. Not affiliated with Weheat.**
+flow. **Never tested with a real account.**
+
+Weheat and its logo, as well as Blackbird, Sparrow and Flint, are trademarks of We Heat. This integration is unofficial and is not affiliated with, endorsed or sponsored by We Heat.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

@@ -3,11 +3,12 @@
 This integration reads your **Weheat** heat pumps (Blackbird, Sparrow, Flint)
 through the official Weheat API, **read only**: nothing is ever commanded.
 
-> Unofficial connector, **not affiliated with Weheat**. **Never tested with a
+> **Never tested with a
 > real account** or heat pump yet: it follows the manufacturer's official
 > library (`weheat`, MIT) and the Weheat integration of Home Assistant. Your
-> feedback is welcome on the Gladys forum. Weheat, Blackbird, Sparrow and
-> Flint are trademarks of their owner.
+> feedback is welcome on the Gladys forum.
+>
+> Weheat and its logo, as well as Blackbird, Sparrow and Flint, are trademarks of We Heat. This integration is unofficial and is not affiliated with, endorsed or sponsored by We Heat.
 
 ## What you get
 

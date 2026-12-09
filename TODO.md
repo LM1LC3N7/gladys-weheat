@@ -161,3 +161,4 @@ up to date at the end of every milestone.
 - **Not checked here (PIPELINE step 1, main session)**: duplicates in the
   store, the core and the forum were checked when the batch was reserved
   (post #275).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = header image of https://weheat.nl ("weheat logo dark.svg" on cdn.prod.website-files.com, unmodified); no press kit. The general sales terms linked from the footer (https://content.weheat.nl/Algemene_verkoop_en_leveringsvoorwaarden, PDF, art. 8) only reserve the intellectual property of the goods and services, nothing on logos. Owner read there: We Heat (the footer says "Weheat is part of" We Fabricate; no legal form found).
